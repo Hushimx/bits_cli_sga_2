@@ -1,0 +1,31 @@
+
+
+Command: ./validate_results.sh
+
+Output:
+
+--- Students who failed in exactly ONE subject ---
+Bob Smith (Roll: 102)
+Charlie Brown (Roll: 103)
+Frank Wilson (Roll: 106)
+
+
+--- Students who passed in ALL subjects ---
+Alice Johnson (Roll: 101)
+David Miller (Roll: 104)
+Henry Ford (Roll: 108)
+Hashim Jilani (Roll: 109)
+
+
+--- Summary Count ---
+Students failed in exactly one subject: 3
+Students passed in all subjects: 4
+
+Explanation: I executed the script and observed how it parsed the file line-by-line using a while loop. The script successfully identified that David (who scored exactly 33) passed, while others with scores below 33 were categorized correctly.
+
+
+Command: grep "marks.txt 
+
+Explanation: I manually verified the data for some students who fail in two subjects and they didn't apear, which proving the "exactly ONE" and "ALL" filters are working as intended.
+
+

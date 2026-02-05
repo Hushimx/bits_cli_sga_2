@@ -1,0 +1,31 @@
+
+
+Command: ./patterns.sh
+
+Output:
+
+Plaintext
+Processing complete. Check vowels.txt, consonants.txt, and mixed.txt.
+Explanation: I ran the script and got the completion message. The script iterated through each word in the input file, applied the regular expression checks, and redirected the words into their respective output files.
+
+4. Verifying the Results (Categorization)
+
+Command: tail -n +1 vowels.txt consonants.txt mixed.txt
+
+Output:
+
+==> vowels.txt <==
+I
+IAEO
+
+==> consonants.txt <==
+sky
+Rhythm
+fly
+
+==> mixed.txt <==
+Banana
+BAIEO
+
+
+Explanation: I used the tail command to view the contents of all three output files simultaneously. I verified that the script correctly categorized "Rhythm" and "fly" as only consonants and "Banana" and "BAIEO" as mixed, while ignoring the uppercase/lowercase differences.

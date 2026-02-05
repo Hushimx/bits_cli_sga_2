@@ -1,0 +1,34 @@
+Command: ./emailcleaner.sh
+
+Output:
+
+
+Cleaning complete.
+Valid emails saved to valid.txt (Duplicates removed).
+Invalid emails saved to invalid.txt.
+
+Explanation: I executed the script and got  the confirmation messages. The script used grep with a specific regular expression to separate the emails into to files "valid" and "invalid". 
+
+4. Verifying Valid and Unique Results
+
+Command: cat valid.txt
+
+Output:
+
+hello@world.com
+user123@gmail.com
+valid1@site.com
+
+Explanation: I opened valid.txt and confirmed that only correctly formatted emails were there, with to dublicated emails.
+
+Verifying Invalid Results
+
+Command: cat invalid.txt
+
+Output:
+
+wrong_format@domain.com
+invalid@domain123.com
+test.email@work.com
+
+Explanation: I open invalid.txt to ensure the script caught format violations. For example, invalid@domain123.com was correctly rejected because the domain was containing digits which is not allowd in domains.

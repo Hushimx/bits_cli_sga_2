@@ -1,0 +1,3 @@
+wrong_format@domain.com
+invalid@domain123.com
+test.email@work.com

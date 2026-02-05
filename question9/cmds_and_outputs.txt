@@ -1,0 +1,22 @@
+Command: gcc zombie_prevent.c -o zombie_prevent
+
+Explanation: I used gcc to compile the source code. 
+
+
+Command: ./zombie_prevent
+
+Output:
+Parent process started (PID: 8797)
+  -> Child 1 (PID: 8798) is running...
+  -> Child 2 (PID: 8799) is running...
+Parent is waiting to reap children...
+  -> Child 3 (PID: 8800) is running...
+  -> Child 2 (PID: 8799) is finishing.
+  -> Child 3 (PID: 8800) is finishing.
+  -> Child 1 (PID: 8798) is finishing.
+Cleanup: Parent just reaped Child with PID 8798
+Cleanup: Parent just reaped Child with PID 8799
+Cleanup: Parent just reaped Child with PID 8800
+All children cleaned up. No zombies left. Parent exiting.
+
+Explanation: I ran the program and got the output. I noticed that even though the children has finished, the parent  printed a "Cleanup" \ for each  PID. This confirmed the wait() function is working and collecting the exit status of each child.

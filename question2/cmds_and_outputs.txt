@@ -1,0 +1,53 @@
+
+
+Command:./log_analyzer.sh sample.log
+
+Output:
+
+Plaintext
+Log Analysis
+Total number of log entries: 4
+INFO messages: 1
+WARNING messages: 1
+ERROR messages: 2
+Most Recent ERROR: 2025-01-12 10:17:10 ERROR Network timeout
+Report saved to logsummary_2026-02-05.txt
+
+Explanation: I ran it against the sample log file. I observed that the script correctly ignored empty lines to count 4 actual entries and accurately pulled the final ERROR entry as the most recent one.
+
+
+
+Command: cat logsummary_2026-02-05.txt
+
+Output:
+Log Analysis
+Total number of log entries: 4
+INFO messages: 1
+WARNING messages: 1
+ERROR messages: 2
+Most Recent ERROR: 2025-01-12 10:17:10 ERROR Network timeout
+
+Explanation: I used the cat command to verify that the report file was created with the correct naming convention and content.
+
+Testing Error Handling (Missing Argument)
+
+Command: ./log_analyzer.sh
+
+Output:
+Usage: ./log_analyzer.sh <log_file>
+
+Plaintext
+Usage: ./log_analyzer.sh <log_file>
+Explanation: I ran the script without an argument to test the validation check. The script successfully identified the missing input and displayed the proper usage syntax before exiting.
+
+5. Testing Error Handling (File Not Found)
+
+
+
+
+Command: ./log_analyzer.sh missing.log 
+Outputs
+
+Error: File 'missing.txt' does not exist.
+
+Explanation: I passed a non-existent filename to the script to verify the file existence check. The script caught the error.

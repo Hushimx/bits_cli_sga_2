@@ -1,0 +1,29 @@
+
+
+Command: cat input.txt
+
+Output:
+
+The quick brown fox jumps over the lazy dog. The fox was very quick.
+
+superlongword
+
+Explanation: I printed the content of input.txt . The file contains repeated words and punctuation to test the script's ability to normalize case and ignore special characters.
+
+
+
+Command: ./metrics.sh
+
+Output:
+
+
+--- Text Metrics for input.txt ---
+Longest word:      superlongword
+Shortest word:     dog
+Average length:    4.4
+Unique words:      11
+
+Explanation: I ran the script and it gave m the statistical output. The script successfully identified "superlongword" as the longest word and correctly.
+
+
+

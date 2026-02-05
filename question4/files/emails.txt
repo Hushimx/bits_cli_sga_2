@@ -1,0 +1,7 @@
+user123@gmail.com
+user123@gmail.com
+wrong_format@domain.com
+valid1@site.com
+invalid@domain123.com
+test.email@work.com
+hello@world.com

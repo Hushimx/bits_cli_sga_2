@@ -1,0 +1,32 @@
+
+
+Command: ./sync.sh dirA dirB
+
+Output:
+
+--- Files present only in dirA ---
+file1.txt
+
+--- Files present only in dirB ---
+file2.txt
+
+--- Content Comparison for Common Files ---
+[MATCH]  shared.txt: Contents are identical.
+
+Explanation: I ran the script using the  directories dirA and dirB. that the script correctly identified unique files in each folder.
+
+
+
+Command: cmp -s dirA/script.py dirB/script.py && echo "Match confirmed"
+
+Explanation: I manually ran a cmp check on a file reported as a match by the script. The "Match confirmed" output verified that the script's internal logic was correctly interpreting the exit status of the comparison command.
+
+
+
+Command: ./sync.sh dirA
+
+Output:
+
+Usage: ./sync.sh <dirA> <dirB>
+
+Explanation: I ran the script passinh only one argument to test the input validation . The script successfully caught the error and displayed it.

@@ -1,0 +1,38 @@
+
+
+Command: gcc signal_demo.c -o signal_demo
+
+Explanation: I compiled the C source code using the gcc compiler.
+
+
+
+Command: ./signal_demo
+
+Output:
+
+Parent Process (PID: 9337) is now running indefinitely...
+Parent is working...
+Parent is working...
+Parent is working...
+[Child 1] Sending SIGTERM to parent...
+
+[Parent] Received SIGTERM (Termination Signal) from child. Preparing to close...
+Parent is working...
+Parent is working...
+Parent is working...
+[Child 2] Sending SIGINT to parent...
+
+[Parent] Received SIGINT (Interrupt Signal) from child. Graceful exit initiated.
+Parent has exited gracefully. Goodbye!
+
+Explanation: I ran the program and observed the parent process running its loop. I verified that it responded to the SIGTERM from the first child without stopping, and then correctly exited after receiving the SIGINT from the second child 5 seconds later.
+
+
+
+Command: ps -ef | grep signal_demo
+
+Output:
+
+ttt         9066    4128  0 19:33 pts/0    00:00:00 grep --color=auto signal_demo
+
+Explanation: I ran this command immediately after the program finished to ensure all background processes were dead. Since only the grep command itself appeared in the output, it proves that the parent and both children exited the system successfully.

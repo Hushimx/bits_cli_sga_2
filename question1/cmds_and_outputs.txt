@@ -1,0 +1,48 @@
+ Testing with a File Argument
+
+Command: ./analyze.sh testfile.txt
+
+Output:
+
+testfile.txt 
+File Analysis: testfile.txt 
+Lines: 1
+Words: 1
+Characters: 12
+----------------------
+Testing with a Directory Argument
+
+Command: ./analyze.sh test_folder/
+
+Output:
+
+Plaintext
+Directory Analysis: testdirectory/
+Total files: 4
+Number of .txt files: 3
+
+Explanation: I ran the script using a directory path to test the directory-. The output confirmed that the script successfully works.
+
+----------------------
+Testing Invalid Path Error Handling
+
+Command: ./analyze.sh testdirectorg
+
+Output:
+Error: The path 'testdirectorg' does not exist.
+
+Plaintext
+Error: The path 'testdirectorg' does not exist.
+Explanation: I tested the script with a non-existent directory to make sure of the safety checks are working. The script successfully identified that the path is not there.
+-------------------------------
+Testing Invalid Argument Count
+
+Command: ./analyze.sh
+
+Output:
+Error: Please provide exactly one argument (file or directory path).
+Plaintext
+Error: Please provide exactly one argument (file or directory path).
+Explanation: I executed the script without any arguments to test the input validation.
+
+

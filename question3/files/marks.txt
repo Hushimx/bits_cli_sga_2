@@ -1,0 +1,9 @@
+101,Alice Johnson,85,92,78
+102,Bob Smith,25,45,50
+103,Charlie Brown,40,30,60
+104,David Miller,33,33,33
+105,Eve Davis,20,15,80
+106,Frank Wilson,90,88,29
+107,Grace Lee,10,5,2
+108,Henry Ford,75,80,85
+109,Hashim Jilani,99,99,99

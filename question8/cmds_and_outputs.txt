@@ -1,0 +1,27 @@
+
+
+Command: ./bg_move.sh test_files
+
+Output:
+
+Starting background move operations from test_files to test_files/backup...
+Parent Script PID: 8322
+Moving doc1.txt [PID: 8325]
+Moving doc2.txt [PID: 8327]
+Moving doc3.txt [PID: 8329]
+Moving doc4.txt [PID: 8331]
+Moving doc5.txt [PID: 8333]
+Waiting for all background tasks to finish...
+All files moved successfully to test_files/backup.
+
+Explanation: I ran the script and got the output of each individual PID for each file move. By using the & operator and capturing $!, the script successfully demonstrated parallel execution, while the wait command ensured the script didn't exit until every file was safely moved.
+
+
+
+Command: ls test_files/backup
+
+Output:
+
+Plaintext
+doc1.txt  doc2.txt  doc3.txt  doc4.txt  doc5.txt
+Explanation: I inspected the backup/ subdirectory to confirm that all background operations finished correctly.
